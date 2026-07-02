@@ -1,0 +1,6 @@
+{
+  "name": "OneForAll Multi-Service Platform",
+  "description": "A premium adaptive platform for luxury grooming, fresh groceries, hotel bookings, and medical wellness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  
+  /* Shared Base Color Palettes */
+  --color-oneforall-bg: #fdf7ff;
+  --color-oneforall-primary: #4f378a;
+  --color-oneforall-secondary: #63597c;
+  --color-oneforall-tertiary: #765b00;
+
+  /* Theme-specific Accent and Surface Tokens */
+  --color-barber-bg: #111111;
+  --color-barber-surface: #1e1e1e;
+  --color-barber-accent: #c59b6d;
+  --color-barber-accent-hover: #b08557;
+
+  --color-grocery-bg: #f8fafc;
+  --color-grocery-surface: #ffffff;
+  --color-grocery-accent: #10b981;
+  --color-grocery-accent-hover: #059669;
+
+  --color-hotel-bg: #fafaf9;
+  --color-hotel-surface: #ffffff;
+  --color-hotel-accent: #f59e0b;
+  --color-hotel-accent-hover: #d97706;
+
+  --color-medico-bg: #f0fdf4;
+  --color-medico-surface: #ffffff;
+  --color-medico-accent: #3b82f6;
+  --color-medico-accent-hover: #2563eb;
+
+  /* Warm Lifestyle System Theme Palette */
+  --color-warm-bg: #fff8ef;
+  --color-warm-on-bg: #1e1b12;
+  --color-warm-surface: #fff8ef;
+  --color-warm-surface-dim: #e1d9ca;
+  --color-warm-surface-bright: #fff8ef;
+  --color-warm-surface-lowest: #ffffff;
+  --color-warm-surface-low: #fbf3e3;
+  --color-warm-surface-container: #f5eddd;
+  --color-warm-surface-high: #efe7d8;
+  --color-warm-surface-highest: #e9e2d2;
+  --color-warm-on-surface: #1e1b12;
+  --color-warm-on-surface-variant: #4c4634;
+  --color-warm-inverse-surface: #343026;
+  --color-warm-inverse-on-surface: #f8f0e0;
+  --color-warm-outline: #7e7762;
+  --color-warm-outline-variant: #cfc6ae;
+  --color-warm-primary: #705d00;
+  --color-warm-on-primary: #ffffff;
+  --color-warm-primary-container: #f4d03f;
+  --color-warm-on-primary-container: #6c5900;
+  --color-warm-inverse-primary: #e7c433;
+  --color-warm-secondary: #645f38;
+  --color-warm-on-secondary: #ffffff;
+  --color-warm-secondary-container: #e8e1af;
+  --color-warm-on-secondary-container: #68643c;
+  --color-warm-tertiary: #006879;
+  --color-warm-on-tertiary: #ffffff;
+  --color-warm-tertiary-container: #65e3ff;
+  --color-warm-on-tertiary-container: #006474;
+}
+
+/* Glassmorphism utility helpers */
+.glass-header {
+  background-color: rgba(253, 247, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.glass-header-dark {
+  background-color: rgba(17, 17, 17, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 100, 100, 0.2);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 100, 100, 0.4);
+}
+
+/* Fade in entering transition animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
